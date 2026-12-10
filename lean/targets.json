@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-051003-829B-cohen-conjecture-28-twin-primes-between-consecutive-cubes",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "For each positive integer $n$, let $T(n)$ be the number of pairs $(p,p+2)$ of primes with $n^3<p$ and $p+2<(n+1)^3$.\n\nDoes the following conjunction from Cohen’s Conjecture 28 hold?\n\n1. For every positive integer $n$, $T(n)\\ge 2$.\n2. For every positive integer $k$, there is a positive integer $N$ such that $T(n)\\ge k$ for every integer $n\\ge N$.\n3. For each $k=1,\\ldots,17$, $T(n)\\ge k$ for every integer $n\\ge a_k$, where\n\n$$\n(a_1,\\ldots,a_{17})=(1,1,3,5,8,10,10,10,10,11,13,15,15,15,15,15,20).\n$$",
+          "title": "Cohen’s Conjecture 28 on twin primes between consecutive cubes",
+          "value": "The question joins an eventual-growth assertion for twin-prime counts with explicit bounds for seventeen pair counts. The published counts allow those quantitative cutoffs to be checked against the first intervals."
+        },
+        "zh": {
+          "statement": "对每个正整数 $n$，用 $T(n)$ 表示满足 $n^3<p$ 且 $p+2<(n+1)^3$ 的孪生素数对 $(p,p+2)$ 的个数。\n\nCohen 猜想 28 所列的以下三项断言是否同时成立？\n\n1. 对每个正整数 $n$，有 $T(n)\\ge 2$。\n2. 对每个正整数 $k$，存在正整数 $N$，使得每个整数 $n\\ge N$ 都满足 $T(n)\\ge k$。\n3. 对 $k=1,\\ldots,17$ 中的每一个 $k$，每个整数 $n\\ge a_k$ 都满足 $T(n)\\ge k$，其中\n\n$$\n(a_1,\\ldots,a_{17})=(1,1,3,5,8,10,10,10,10,11,13,15,15,15,15,15,20).\n$$",
+          "title": "Cohen 关于相邻立方数之间孪生素数对的猜想 28",
+          "value": "猜想同时涉及孪生素数对计数的最终增长和 17 个具体阈值。论文列出的计数可用于逐项检验这些阈值在最初若干区间内的表现。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Joel E. Cohen"
+        ],
+        "locator": "§2.5, Conjecture 28, printed and PDF p. 18. The twin-prime definition is in §2.1.2 (p. 6), and the first 25 counts and the interval examples are in §2.5 (p. 17).",
+        "path": "README.md",
+        "prior_credit": "Cohen stated the full conjecture on p. 18. His numerical list on p. 17 gives nine pairs at n = 11. The printed threshold N(10) = 11 requires at least ten there, so the two pages together give a counterexample to the conjunction. TrureTuring certified this refutation in D5.S0.Certificates.CohenConsecutiveCubePrimePairThresholdRefutation.result28 at commit 60e05b8f00446405fcf3d4251896a4c004852ef7.",
+        "revision": "8768dbad68f03a7bfc2f8bd7e06e5a08274622ec",
+        "sha256": "a2f5a8686e88310a952458cccc2935bce3c97c985d5dd9b6254478613f176ba9"
+      },
+      "state": "preparing",
+      "target_digest": "49c59e861751edfa66d33e5ba889d36f0f1aef01260641f7c8ebf60f136ad560"
+    }
+  }
 }
