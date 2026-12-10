@@ -24,6 +24,30 @@
           "value": "猜想同时涉及孪生素数对计数的最终增长和 17 个具体阈值。论文列出的计数可用于逐项检验这些阈值在最初若干区间内的表现。"
         }
       },
+      "review": {
+        "boundary_cases": "The two cube endpoints are excluded, the first interval begins at index one, and each threshold is inclusive. The tenth threshold includes index eleven, with the reported count nine.",
+        "correspondence": {
+          "conclusion": "The target conjoins the uniform count bound of two, the eventual lower bound for each positive k, and the seventeen concrete lower-bound assertions in the order of k.",
+          "correspondence": "The positive-index guard and each inclusive lower-bound implication match the frozen prose. The target uses the same interval filter and conjunction as the pinned claim28.",
+          "definitions": "Page 6 defines the two primes in a pair and page 17 locates both inside the interval between consecutive cubes. The finite count uses the smaller prime as its index.",
+          "hypotheses": "The paper takes natural numbers to start at one. Lean expresses positive indices by lower bounds and permits raising the existential natural threshold to at least one.",
+          "reviewer": "site-review-bUeZcYCMc-jSPn30NbeJzN-BTfrTSKCXqpNeBQy5PGo",
+          "scope": "The affirmative proposition is the full printed conjecture. The page 17 count at index eleven refutes its tenth explicit threshold. The two general assertions retain independent source coordinates.",
+          "source_statement": "Cohen, Journal of Integer Sequences 28 (2025), Article 25.4.7, §2.5, p. 18, Conjecture 28, from the opening assertion through the last threshold."
+        },
+        "dependencies": "The frozen target needs only Mathlib. The count uses finite intervals and decidable natural primality. A later proof submission can import the pinned TrureTuring result28.",
+        "domains": "The interval index, pair-count bound, and printed thresholds are positive integers. Smaller primes are natural numbers. Each threshold witness may depend on the pair-count bound.",
+        "evidence": {
+          "audit_sha256": "c44b5ab63d7ea7c52146f85936fe420ec6f577e568241d509cf852b60d7991a2",
+          "owner_pull_request": 1,
+          "proposal_sha256": "615011f8a9375df35ea00f93aaa01b6318d8b8d23e2bc08ac81aef04c40ded6e"
+        },
+        "nonvacuity": "The first printed interval has the two example pairs (3, 5) and (5, 7). For every explicit threshold, its own index satisfies the premise of the corresponding implication.",
+        "preparer": "site-publication-8768dbad68f03a7bfc2f8bd7e06e5a08274622ec",
+        "reviewer": "site-review-bUeZcYCMc-jSPn30NbeJzN-BTfrTSKCXqpNeBQy5PGo",
+        "source_sha256": "a2f5a8686e88310a952458cccc2935bce3c97c985d5dd9b6254478613f176ba9",
+        "target_digest": "49c59e861751edfa66d33e5ba889d36f0f1aef01260641f7c8ebf60f136ad560"
+      },
       "source": {
         "authors": [
           "Joel E. Cohen"
@@ -34,7 +58,7 @@
         "revision": "8768dbad68f03a7bfc2f8bd7e06e5a08274622ec",
         "sha256": "a2f5a8686e88310a952458cccc2935bce3c97c985d5dd9b6254478613f176ba9"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "49c59e861751edfa66d33e5ba889d36f0f1aef01260641f7c8ebf60f136ad560"
     }
   }

@@ -1,0 +1,189 @@
+{
+  "clauses": [
+    {
+      "excerpt": "For each positive integer $n$, let $T(n)$ be the number of pairs $(p,p+2)$ of primes with $n^3<p$ and $p+2<(n+1)^3$.",
+      "id": "twin-pair-count",
+      "lean_fragment": "def twinPairCount (n : ℕ) : ℕ :=\n  ((Finset.Ico (n ^ 3 + 1) ((n + 1) ^ 3)).filter\n    (fun p => p + 2 < (n + 1) ^ 3 ∧ Nat.Prime p ∧ Nat.Prime (p + 2))).card",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "1. For every positive integer $n$, $T(n)\\ge 2$.",
+      "id": "uniform-two",
+      "lean_fragment": "  (∀ n, 1 ≤ n → 2 ≤ twinPairCount n) ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "2. For every positive integer $k$, there is a positive integer $N$ such that $T(n)\\ge k$ for every integer $n\\ge N$.",
+      "id": "eventual-every-positive-count",
+      "lean_fragment": "  (∀ k, 1 ≤ k → ∃ N, ∀ n, N ≤ n → k ≤ twinPairCount n) ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "3. For each $k=1,\\ldots,17$, $T(n)\\ge k$ for every integer $n\\ge a_k$, where\n\n$$\n(a_1,\\ldots,a_{17})=(1,1,3,5,8,10,10,10,10,11,13,15,15,15,15,15,20).\n$$",
+      "id": "explicit-threshold-01",
+      "lean_fragment": "  (∀ n, 1 ≤ n → 1 ≤ twinPairCount n) ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "3. For each $k=1,\\ldots,17$, $T(n)\\ge k$ for every integer $n\\ge a_k$, where\n\n$$\n(a_1,\\ldots,a_{17})=(1,1,3,5,8,10,10,10,10,11,13,15,15,15,15,15,20).\n$$",
+      "id": "explicit-threshold-02",
+      "lean_fragment": "  (∀ n, 1 ≤ n → 2 ≤ twinPairCount n) ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "3. For each $k=1,\\ldots,17$, $T(n)\\ge k$ for every integer $n\\ge a_k$, where\n\n$$\n(a_1,\\ldots,a_{17})=(1,1,3,5,8,10,10,10,10,11,13,15,15,15,15,15,20).\n$$",
+      "id": "explicit-threshold-03",
+      "lean_fragment": "  (∀ n, 3 ≤ n → 3 ≤ twinPairCount n) ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "3. For each $k=1,\\ldots,17$, $T(n)\\ge k$ for every integer $n\\ge a_k$, where\n\n$$\n(a_1,\\ldots,a_{17})=(1,1,3,5,8,10,10,10,10,11,13,15,15,15,15,15,20).\n$$",
+      "id": "explicit-threshold-04",
+      "lean_fragment": "  (∀ n, 5 ≤ n → 4 ≤ twinPairCount n) ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "3. For each $k=1,\\ldots,17$, $T(n)\\ge k$ for every integer $n\\ge a_k$, where\n\n$$\n(a_1,\\ldots,a_{17})=(1,1,3,5,8,10,10,10,10,11,13,15,15,15,15,15,20).\n$$",
+      "id": "explicit-threshold-05",
+      "lean_fragment": "  (∀ n, 8 ≤ n → 5 ≤ twinPairCount n) ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "3. For each $k=1,\\ldots,17$, $T(n)\\ge k$ for every integer $n\\ge a_k$, where\n\n$$\n(a_1,\\ldots,a_{17})=(1,1,3,5,8,10,10,10,10,11,13,15,15,15,15,15,20).\n$$",
+      "id": "explicit-threshold-06",
+      "lean_fragment": "  (∀ n, 10 ≤ n → 6 ≤ twinPairCount n) ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "3. For each $k=1,\\ldots,17$, $T(n)\\ge k$ for every integer $n\\ge a_k$, where\n\n$$\n(a_1,\\ldots,a_{17})=(1,1,3,5,8,10,10,10,10,11,13,15,15,15,15,15,20).\n$$",
+      "id": "explicit-threshold-07",
+      "lean_fragment": "  (∀ n, 10 ≤ n → 7 ≤ twinPairCount n) ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "3. For each $k=1,\\ldots,17$, $T(n)\\ge k$ for every integer $n\\ge a_k$, where\n\n$$\n(a_1,\\ldots,a_{17})=(1,1,3,5,8,10,10,10,10,11,13,15,15,15,15,15,20).\n$$",
+      "id": "explicit-threshold-08",
+      "lean_fragment": "  (∀ n, 10 ≤ n → 8 ≤ twinPairCount n) ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "3. For each $k=1,\\ldots,17$, $T(n)\\ge k$ for every integer $n\\ge a_k$, where\n\n$$\n(a_1,\\ldots,a_{17})=(1,1,3,5,8,10,10,10,10,11,13,15,15,15,15,15,20).\n$$",
+      "id": "explicit-threshold-09",
+      "lean_fragment": "  (∀ n, 10 ≤ n → 9 ≤ twinPairCount n) ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "3. For each $k=1,\\ldots,17$, $T(n)\\ge k$ for every integer $n\\ge a_k$, where\n\n$$\n(a_1,\\ldots,a_{17})=(1,1,3,5,8,10,10,10,10,11,13,15,15,15,15,15,20).\n$$",
+      "id": "explicit-threshold-10",
+      "lean_fragment": "  (∀ n, 11 ≤ n → 10 ≤ twinPairCount n) ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "3. For each $k=1,\\ldots,17$, $T(n)\\ge k$ for every integer $n\\ge a_k$, where\n\n$$\n(a_1,\\ldots,a_{17})=(1,1,3,5,8,10,10,10,10,11,13,15,15,15,15,15,20).\n$$",
+      "id": "explicit-threshold-11",
+      "lean_fragment": "  (∀ n, 13 ≤ n → 11 ≤ twinPairCount n) ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "3. For each $k=1,\\ldots,17$, $T(n)\\ge k$ for every integer $n\\ge a_k$, where\n\n$$\n(a_1,\\ldots,a_{17})=(1,1,3,5,8,10,10,10,10,11,13,15,15,15,15,15,20).\n$$",
+      "id": "explicit-threshold-12",
+      "lean_fragment": "  (∀ n, 15 ≤ n → 12 ≤ twinPairCount n) ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "3. For each $k=1,\\ldots,17$, $T(n)\\ge k$ for every integer $n\\ge a_k$, where\n\n$$\n(a_1,\\ldots,a_{17})=(1,1,3,5,8,10,10,10,10,11,13,15,15,15,15,15,20).\n$$",
+      "id": "explicit-threshold-13",
+      "lean_fragment": "  (∀ n, 15 ≤ n → 13 ≤ twinPairCount n) ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "3. For each $k=1,\\ldots,17$, $T(n)\\ge k$ for every integer $n\\ge a_k$, where\n\n$$\n(a_1,\\ldots,a_{17})=(1,1,3,5,8,10,10,10,10,11,13,15,15,15,15,15,20).\n$$",
+      "id": "explicit-threshold-14",
+      "lean_fragment": "  (∀ n, 15 ≤ n → 14 ≤ twinPairCount n) ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "3. For each $k=1,\\ldots,17$, $T(n)\\ge k$ for every integer $n\\ge a_k$, where\n\n$$\n(a_1,\\ldots,a_{17})=(1,1,3,5,8,10,10,10,10,11,13,15,15,15,15,15,20).\n$$",
+      "id": "explicit-threshold-15",
+      "lean_fragment": "  (∀ n, 15 ≤ n → 15 ≤ twinPairCount n) ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "3. For each $k=1,\\ldots,17$, $T(n)\\ge k$ for every integer $n\\ge a_k$, where\n\n$$\n(a_1,\\ldots,a_{17})=(1,1,3,5,8,10,10,10,10,11,13,15,15,15,15,15,20).\n$$",
+      "id": "explicit-threshold-16",
+      "lean_fragment": "  (∀ n, 15 ≤ n → 16 ≤ twinPairCount n) ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "3. For each $k=1,\\ldots,17$, $T(n)\\ge k$ for every integer $n\\ge a_k$, where\n\n$$\n(a_1,\\ldots,a_{17})=(1,1,3,5,8,10,10,10,10,11,13,15,15,15,15,15,20).\n$$",
+      "id": "explicit-threshold-17",
+      "lean_fragment": "  (∀ n, 20 ≤ n → 17 ≤ twinPairCount n)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-8768dbad68f03a7bfc2f8bd7e06e5a08274622ec",
+  "reading": {
+    "en": {
+      "contribution": "The formalization uses the smaller prime to count pairs in open intervals and states both general assertions together with all seventeen explicit bounds.",
+      "credit": "Joel E. Cohen proposed the conjecture and published the counts that give nine pairs at index eleven, where the printed threshold requires ten. TrureTuring supplied the pinned Lean refutation.",
+      "motivation": "Counting twin-prime pairs between successive cubes makes it possible to ask both for a uniform lower bound and for eventual growth, with the printed thresholds giving concrete claims to check.",
+      "statement": "For each positive integer $n$, let $T(n)$ be the number of pairs $(p,p+2)$ of primes with $n^3<p$ and $p+2<(n+1)^3$.\n\nDoes the following conjunction from Cohen’s Conjecture 28 hold?\n\n1. For every positive integer $n$, $T(n)\\ge 2$.\n2. For every positive integer $k$, there is a positive integer $N$ such that $T(n)\\ge k$ for every integer $n\\ge N$.\n3. For each $k=1,\\ldots,17$, $T(n)\\ge k$ for every integer $n\\ge a_k$, where\n\n$$\n(a_1,\\ldots,a_{17})=(1,1,3,5,8,10,10,10,10,11,13,15,15,15,15,15,20).\n$$",
+      "title": "Cohen’s Conjecture 28 on twin primes between consecutive cubes"
+    },
+    "zh": {
+      "contribution": "形式化按每对中较小的素数对开区间内的孪生素数对计数，并保留两条一般断言和全部十七条显式阈值。",
+      "credit": "Joel E. Cohen 提出猜想并发表计数。其数表在第十一个区间给出九对，猜想的显式阈值要求该区间至少十对。TrureTuring 给出了固定提交上的 Lean 否证。",
+      "motivation": "对相邻立方数之间的孪生素数按对计数，可以研究每个区间的一致下界以及计数的最终增长，并用原文数表检查明确给出的阈值。",
+      "statement": "对每个正整数 $n$，用 $T(n)$ 表示满足 $n^3<p$ 且 $p+2<(n+1)^3$ 的孪生素数对 $(p,p+2)$ 的个数。\n\nCohen 猜想 28 所列的以下三项断言是否同时成立？\n\n1. 对每个正整数 $n$，有 $T(n)\\ge 2$。\n2. 对每个正整数 $k$，存在正整数 $N$，使得每个整数 $n\\ge N$ 都满足 $T(n)\\ge k$。\n3. 对 $k=1,\\ldots,17$ 中的每一个 $k$，每个整数 $n\\ge a_k$ 都满足 $T(n)\\ge k$，其中\n\n$$\n(a_1,\\ldots,a_{17})=(1,1,3,5,8,10,10,10,10,11,13,15,15,15,15,15,20).\n$$",
+      "title": "Cohen 关于相邻立方数之间孪生素数对的猜想 28"
+    }
+  },
+  "repository": "lean4human/L4H-20261210-051003-829B-cohen-conjecture-28-twin-primes-between-consecutive-cubes",
+  "review_scope": {
+    "boundary_cases": "The two cube endpoints are excluded, the first interval begins at index one, and each threshold is inclusive. The tenth threshold includes index eleven, with the reported count nine.",
+    "correspondence": {
+      "conclusion": "The target conjoins the uniform count bound of two, the eventual lower bound for each positive k, and the seventeen concrete lower-bound assertions in the order of k.",
+      "correspondence": "The positive-index guard and each inclusive lower-bound implication match the frozen prose. The target uses the same interval filter and conjunction as the pinned claim28.",
+      "definitions": "Page 6 defines the two primes in a pair and page 17 locates both inside the interval between consecutive cubes. The finite count uses the smaller prime as its index.",
+      "hypotheses": "The paper takes natural numbers to start at one. Lean expresses positive indices by lower bounds and permits raising the existential natural threshold to at least one.",
+      "reviewer": "site-review-bUeZcYCMc-jSPn30NbeJzN-BTfrTSKCXqpNeBQy5PGo",
+      "scope": "The affirmative proposition is the full printed conjecture. The page 17 count at index eleven refutes its tenth explicit threshold. The two general assertions retain independent source coordinates.",
+      "source_statement": "Cohen, Journal of Integer Sequences 28 (2025), Article 25.4.7, §2.5, p. 18, Conjecture 28, from the opening assertion through the last threshold."
+    },
+    "dependencies": "The frozen target needs only Mathlib. The count uses finite intervals and decidable natural primality. A later proof submission can import the pinned TrureTuring result28.",
+    "domains": "The interval index, pair-count bound, and printed thresholds are positive integers. Smaller primes are natural numbers. Each threshold witness may depend on the pair-count bound.",
+    "nonvacuity": "The first printed interval has the two example pairs (3, 5) and (5, 7). For every explicit threshold, its own index satisfies the premise of the corresponding implication.",
+    "preparer": "site-publication-8768dbad68f03a7bfc2f8bd7e06e5a08274622ec",
+    "reviewer": "site-review-bUeZcYCMc-jSPn30NbeJzN-BTfrTSKCXqpNeBQy5PGo",
+    "source_sha256": "a2f5a8686e88310a952458cccc2935bce3c97c985d5dd9b6254478613f176ba9",
+    "target_digest": "49c59e861751edfa66d33e5ba889d36f0f1aef01260641f7c8ebf60f136ad560"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Joel E. Cohen"
+    ],
+    "locator": "§2.5, Conjecture 28, printed and PDF p. 18. The twin-prime definition is in §2.1.2 (p. 6), and the first 25 counts and the interval examples are in §2.5 (p. 17).",
+    "path": "README.md",
+    "prior_credit": "Cohen stated the full conjecture on p. 18. His numerical list on p. 17 gives nine pairs at n = 11. The printed threshold N(10) = 11 requires at least ten there, so the two pages together give a counterexample to the conjunction. TrureTuring certified this refutation in D5.S0.Certificates.CohenConsecutiveCubePrimePairThresholdRefutation.result28 at commit 60e05b8f00446405fcf3d4251896a4c004852ef7.",
+    "revision": "8768dbad68f03a7bfc2f8bd7e06e5a08274622ec",
+    "sha256": "a2f5a8686e88310a952458cccc2935bce3c97c985d5dd9b6254478613f176ba9"
+  },
+  "source_digest": "a2f5a8686e88310a952458cccc2935bce3c97c985d5dd9b6254478613f176ba9",
+  "sources": {
+    "README.md": {
+      "sha256": "a2f5a8686e88310a952458cccc2935bce3c97c985d5dd9b6254478613f176ba9"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nprivate local instance primeDecidable (p : ℕ) : Decidable (Nat.Prime p) :=\n  Nat.decidablePrime' p\n\ndef twinPairCount (n : ℕ) : ℕ :=\n  ((Finset.Ico (n ^ 3 + 1) ((n + 1) ^ 3)).filter\n    (fun p => p + 2 < (n + 1) ^ 3 ∧ Nat.Prime p ∧ Nat.Prime (p + 2))).card\n\ndef wishpool_target_prop : Prop :=\n  (∀ n, 1 ≤ n → 2 ≤ twinPairCount n) ∧\n  (∀ k, 1 ≤ k → ∃ N, ∀ n, N ≤ n → k ≤ twinPairCount n) ∧\n  (∀ n, 1 ≤ n → 1 ≤ twinPairCount n) ∧\n  (∀ n, 1 ≤ n → 2 ≤ twinPairCount n) ∧\n  (∀ n, 3 ≤ n → 3 ≤ twinPairCount n) ∧\n  (∀ n, 5 ≤ n → 4 ≤ twinPairCount n) ∧\n  (∀ n, 8 ≤ n → 5 ≤ twinPairCount n) ∧\n  (∀ n, 10 ≤ n → 6 ≤ twinPairCount n) ∧\n  (∀ n, 10 ≤ n → 7 ≤ twinPairCount n) ∧\n  (∀ n, 10 ≤ n → 8 ≤ twinPairCount n) ∧\n  (∀ n, 10 ≤ n → 9 ≤ twinPairCount n) ∧\n  (∀ n, 11 ≤ n → 10 ≤ twinPairCount n) ∧\n  (∀ n, 13 ≤ n → 11 ≤ twinPairCount n) ∧\n  (∀ n, 15 ≤ n → 12 ≤ twinPairCount n) ∧\n  (∀ n, 15 ≤ n → 13 ≤ twinPairCount n) ∧\n  (∀ n, 15 ≤ n → 14 ≤ twinPairCount n) ∧\n  (∀ n, 15 ≤ n → 15 ≤ twinPairCount n) ∧\n  (∀ n, 15 ≤ n → 16 ≤ twinPairCount n) ∧\n  (∀ n, 20 ≤ n → 17 ≤ twinPairCount n)\n",
+    "state": "preparing",
+    "target_digest": "49c59e861751edfa66d33e5ba889d36f0f1aef01260641f7c8ebf60f136ad560"
+  },
+  "target_id": "proposition"
+}
